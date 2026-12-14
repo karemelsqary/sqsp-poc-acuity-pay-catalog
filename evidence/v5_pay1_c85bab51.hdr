@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Mon, 14 Dec 2026 19:16:00 GMT
+content-type: text/html; charset=UTF-8
+content-length: 27254
+set-cookie: AWSALBTG=BIfnPiciq8GxnFMhi60QtToERhyJ/xvoncUCq2Zhj9DJYLZEJ8LFZgkfYhQNbSqmZcMMOx0Fb55Mdve4E8j6sV6pZGiDhnX3x4h1WlndMvtIgKiu8LEU8bEtxKq5Am4pT83HvCHI2c1kftbnCTf/5IEuIGEPWm0HzK4kWgB8VNBR7EGfVEI=; Expires=Mon, 21 Dec 2026 19:16:00 GMT; Path=/
+set-cookie: AWSALBTGCORS=BIfnPiciq8GxnFMhi60QtToERhyJ/xvoncUCq2Zhj9DJYLZEJ8LFZgkfYhQNbSqmZcMMOx0Fb55Mdve4E8j6sV6pZGiDhnX3x4h1WlndMvtIgKiu8LEU8bEtxKq5Am4pT83HvCHI2c1kftbnCTf/5IEuIGEPWm0HzK4kWgB8VNBR7EGfVEI=; Expires=Mon, 21 Dec 2026 19:16:00 GMT; Path=/; SameSite=None; Secure
+server: Apache
+set-cookie: PHPSESSID=989biudekp38medobsif6opguq; expires=Wed, 13 Jan 2027 19:15:59 GMT; Max-Age=2591999; path=/; secure; HttpOnly
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+p3p: CP="CAO PSA OUR"
+vary: Accept-Encoding,User-Agent
+strict-transport-security: max-age=63072000; preload
+x-content-type-options: nosniff
+x-served-by: churchill
+

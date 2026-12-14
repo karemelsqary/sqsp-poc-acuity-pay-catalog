@@ -1,0 +1,137 @@
+Generated offline from the captured page bodies (no extra requests). Sizes on disk differ by 2 bytes from the
+validator's wire counts because the individual business owner's name and email address in the published business
+description were redacted for this public repo (REDACTED-INDIVIDUAL-NAME / REDACTED-INDIVIDUAL-EMAIL).
+
+v1  GET /schedule/5aa9a9a2 (canonical scheduling page)   appointmentTypes=  7  calendar-less=  0  forms=1  private:true count=0  isHipaa=False
+v2  GET /schedule/5aa9a9a2/pay/1                         appointmentTypes= 42  calendar-less= 35  forms=2  private:true count=0  isHipaa=False
+v3  GET /schedule/5aa9a9a2/pay/zzz (control)             appointmentTypes=  7  calendar-less=  0  forms=1  private:true count=0  isHipaa=False
+v4  GET /schedule/c85bab51 (canonical scheduling page)   appointmentTypes=  3  calendar-less=  0  forms=2  private:true count=0  isHipaa=False
+v5  GET /schedule/c85bab51/pay/1                         appointmentTypes= 13  calendar-less= 10  forms=2  private:true count=0  isHipaa=False
+v6  GET /schedule/5aa9a9a2/pay/99999 (id value irrelevant) appointmentTypes= 42  calendar-less= 35  forms=2  private:true count=0  isHipaa=False
+
+BUSINESS payload identity (offline compare of the var BUSINESS object, sorted-key JSON):
+  v1 vs v3 : identical = True
+  v2 vs v6 : identical = True
+  (the two HTML files differ only in PYLON_SESSION_ID, a client-generated UUID)
+
+Delta v1 -> v2 on styledbydessy.as.me (5aa9a9a2): +35 appointment types, -0; +1 form (1917576).
+Delta v4 -> v5 on helpingyoutoheal.as.me (c85bab51): +10 appointment types (4 class, 6 series), -0; forms unchanged.
+Every over-released type has calendarIDs: [] and private: false. No type with private:true exists in any render.
+No other BUSINESS key differs between the two routes (calendars, addons, products, paymentProcessors,
+featureFlags, styles are all identical); the delta is exactly appointmentTypes + forms.
+
+Three verbatim over-released records from v2 (styledbydessy.as.me, categories the scheduling page omits):
+{
+ "id": 25649601,
+ "name": "Braided Crochet",
+ "active": true,
+ "description": "Hair is not included in this service.",
+ "duration": 120,
+ "price": "55.00",
+ "category": "Crochets",
+ "color": "#3DBE8B",
+ "private": false,
+ "type": "service",
+ "image": "",
+ "classSize": null,
+ "paddingAfter": 0,
+ "paddingBefore": 0,
+ "calendarIDs": [],
+ "addonIDs": [
+  2557190,
+  2557189
+ ],
+ "formIDs": [],
+ "paymentRequired": false,
+ "isOnlinePaymentNotAllowed": false,
+ "showSmsOptIn": false,
+ "canChooseQuantity": false,
+ "smsRemindersEnabled": false
+}
+{
+ "id": 25649630,
+ "name": "Loose Hair Crochet",
+ "active": true,
+ "description": "Hair is not included with this service.",
+ "duration": 210,
+ "price": "85.00",
+ "category": "Crochets",
+ "color": "#3DBE8B",
+ "private": false,
+ "type": "service",
+ "image": "",
+ "classSize": null,
+ "paddingAfter": 0,
+ "paddingBefore": 0,
+ "calendarIDs": [],
+ "addonIDs": [
+  2557190,
+  2557189
+ ],
+ "formIDs": [],
+ "paymentRequired": false,
+ "isOnlinePaymentNotAllowed": false,
+ "showSmsOptIn": false,
+ "canChooseQuantity": false,
+ "smsRemindersEnabled": false
+}
+{
+ "id": 36383314,
+ "name": "Small Feed-in Braids",
+ "active": true,
+ "description": "",
+ "duration": 240,
+ "price": "150.00",
+ "category": "Feed-in Braids",
+ "color": "#3DBE8B",
+ "private": false,
+ "type": "service",
+ "image": "",
+ "classSize": null,
+ "paddingAfter": 0,
+ "paddingBefore": 0,
+ "calendarIDs": [],
+ "addonIDs": [
+  2557189
+ ],
+ "formIDs": [
+  1914254
+ ],
+ "paymentRequired": false,
+ "isOnlinePaymentNotAllowed": false,
+ "showSmsOptIn": false,
+ "canChooseQuantity": false,
+ "smsRemindersEnabled": false
+}
+
+The intake form the scheduling page omits (verbatim from v2):
+{
+ "id": 1917576,
+ "name": "Loc Hair Color ",
+ "description": "",
+ "order": 0,
+ "adminOnly": false,
+ "fields": [
+  {
+   "type": "CHECKBOX_LIST",
+   "typeID": 8,
+   "fieldID": 10655633,
+   "name": "Please choose a color.",
+   "order": 0,
+   "active": true,
+   "isRequired": true,
+   "options": [
+    "1",
+    "1b",
+    "2",
+    "4",
+    "27",
+    "30",
+    "color not listed above( please contact me with desired color)"
+   ]
+  }
+ ]
+}
+
+Hidden categories on styledbydessy.as.me (v2 minus v1): ['Crochets', 'Feed-in Braids', "Kids' Styles ", 'Knotless Braids', 'Locs', 'Natural Hairstyles', 'Touch Ups']
+Hidden categories on helpingyoutoheal.as.me (v5 minus v4): [' Group Session', ' Webinar']
